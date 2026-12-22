@@ -23,8 +23,8 @@ $config = [
     ],
     'components' => [
         'request' => [
-            // !!! insert a secret key in the following (if it is empty) - this is required by cookie validation
-            'cookieValidationKey' => '-nibUTiH6Tj44m1hPjiWbuYIEkW2s9rT',
+            'cookieValidationKey' => getenv('COOKIE_VALIDATION_KEY')
+                ?: (is_file(__DIR__ . '/cookie-local.php') ? require __DIR__ . '/cookie-local.php' : ''),
         ],
         'cache' => [
             'class' => \yii\caching\FileCache::class,

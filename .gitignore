@@ -38,3 +38,10 @@ tests/_support/_generated
 # Local database credentials
 /config/db.php
 /.env
+
+# Local runtime settings
+/config/cookie-local.php
+/setup/project24.local.conf
+/node_modules/
+.env.*
+!.env.example

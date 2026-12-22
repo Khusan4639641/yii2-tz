@@ -43,18 +43,18 @@ $config = [
                 [
                     'class' => \yii\log\FileTarget::class,
                     'levels' => ['error', 'warning'],
+                    'logVars' => [],
                 ],
             ],
         ],
         'db' => $db,
-        /*
         'urlManager' => [
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'rules' => [
+                'payment/webhook' => 'payment/webhook',
             ],
         ],
-        */
     ],
     'params' => $params,
 ];
